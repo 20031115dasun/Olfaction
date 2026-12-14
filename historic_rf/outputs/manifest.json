@@ -1,0 +1,17 @@
+{
+ "file": "data/Dataset2_final_w_molblock.csv",
+ "sha256": "c82d281a56006c06ca0a6232ee7941124f28439ba7f21850dd326edeceab1415",
+ "rows_downloaded": 8806,
+ "final_molecules": 8182,
+ "fruity_positive": 2214,
+ "dev_molecules": 6517,
+ "test_molecules": 1665,
+ "random_seed": 42,
+ "versions": {
+  "python": "3.13.9",
+  "scikit-learn": "1.7.2",
+  "rdkit": "2026.09.3",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3"
+ }
+}
