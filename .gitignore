@@ -1,0 +1,8 @@
+
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+__MACOSX/
+.venv/
+.env

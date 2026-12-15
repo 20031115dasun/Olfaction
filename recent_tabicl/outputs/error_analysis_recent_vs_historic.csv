@@ -1,0 +1,6 @@
+Subset,n,FRUITY,AP TabICLv2 (n_estimators=1),"AP TabICLv2 (n_estimators=8, default)",AP Random Forest (proposal)
+All test molecules,1665,446,0.6823,0.6875,0.6362
+Unique 8 numbers,805,152,0.5337,0.5411,0.4687
+Shares its 8 numbers with another molecule,860,294,0.7465,0.749,0.7062
+Without ODORLESS molecules,1505,446,0.6847,0.6901,0.6414
+Without other fruit-word molecules,1541,446,0.7129,0.7192,0.6767

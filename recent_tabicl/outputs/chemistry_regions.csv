@@ -1,0 +1,5 @@
+Test molecules,n,FRUITY,AP TabICLv2 (n_estimators=1),"AP TabICLv2 (n_estimators=8, default)",AP Random Forest (proposal)
+No rings,696,254,0.7732,0.7763,0.7243
+Ring skeleton not in development data,155,12,0.2047,0.1999,0.2348
+Ring skeleton seen 1-4 times,113,9,0.257,0.2549,0.0773
+Ring skeleton seen 5 or more times,701,171,0.5477,0.5619,0.5153

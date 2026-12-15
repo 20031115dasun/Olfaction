@@ -1,0 +1,4 @@
+Check,Molecules,Test n,AP TabICLv2 (n_estimators=1),AUROC TabICLv2 (n_estimators=1),AP Random Forest (proposal),AUROC Random Forest (proposal)
+Without ODORLESS negatives,7350,1465,0.6973,0.809,0.6349,0.7642
+Without fruit-word negatives,7569,1539,0.6978,0.8336,0.6408,0.8036
+Scaffold split (new ring skeletons),8182,769,0.52,0.7654,0.4715,0.7417

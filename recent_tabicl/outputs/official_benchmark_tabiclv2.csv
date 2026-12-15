@@ -1,0 +1,4 @@
+,Test AUROC,Test AUPRC
+Random Forest - published (Suh et al.),0.8317,
+Random Forest - our historic run,0.8297,
+TabICLv2 (n_estimators=1) - this run,0.8593454088952653,0.7210823891100959
