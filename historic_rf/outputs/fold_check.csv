@@ -1,0 +1,11 @@
+Fold,Role,Molecules,Groups,FRUITY,FRUITY share
+0,locked test,1665,1380,446,0.268
+1,development,1639,1375,438,0.267
+2,development,1622,1377,471,0.29
+3,development,1611,1366,430,0.267
+4,development,1645,1384,429,0.261
+inner 0,threshold selection,1293,1096,372,0.288
+inner 1,threshold selection,1296,1093,354,0.273
+inner 2,threshold selection,1273,1100,346,0.272
+inner 3,threshold selection,1335,1112,363,0.272
+inner 4,threshold selection,1320,1101,333,0.252

@@ -7,6 +7,23 @@
  "dev_molecules": 6517,
  "test_molecules": 1665,
  "random_seed": 42,
+ "excluded": {
+  "unreadable_smiles": 0,
+  "mixtures_or_salts": 593,
+  "no_usable_odour_words": 0,
+  "repeated_molecules_merged": 31
+ },
+ "annotation_fields": [
+  "ifra1",
+  "ifra2",
+  "ifra3"
+ ],
+ "positive_rule": "exact word FRUITY in ifra1-ifra3, case ignored, no synonyms",
+ "canonicalisation": "RDKit canonical isomeric SMILES; repeated SMILES pooled with the union of their odour words; groups use non-isomeric canonical SMILES",
+ "connectivity_groups": 6882,
+ "descriptor_missing_values": 0,
+ "molecules_sharing_descriptor_vector": 4178,
+ "processing_notebook": "notebooks/01_historic_random_forest.ipynb",
  "versions": {
   "python": "3.13.9",
   "scikit-learn": "1.7.2",

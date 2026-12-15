@@ -27,3 +27,24 @@
 ## Note on labels
 
 The ifra1 to ifra3 columns are the authors' standardised odour descriptors, built from 10 odour databases and mapped to the IFRA vocabulary. They are not the raw IFRA glossary labels.
+
+## Use of the original code
+
+| Notebook cell | What it contains |
+|---|---|
+| Cell 1 | The authors' functions, copied unchanged from the OSF notebook (including their comments) |
+| Cell 3 | The authors' main block, copied unchanged, with three changes: the file path, only the FRUITY label, and only the Random Forest with their settings (the other feature sets and models are outside this project) |
+| Cells 8–16 | scikit-learn RandomForestClassifier, used as provided, with the settings from our proposal |
+| Cells 17–20 | Breiman and Cutler's original code through the R package randomForest, used as provided |
+
+Our own code only prepares the data, makes the split, chooses thresholds, scores the results and draws the plots.
+
+## Licences
+
+| Item | Licence |
+|---|---|
+| Paper (Suh et al., 2025) | CC BY 4.0 |
+| Dataset and authors' code (OSF) | Not stated on the OSF page; check the project settings at https://osf.io/vfru6/ |
+| scikit-learn | BSD-3-Clause |
+| RDKit | BSD-3-Clause |
+| R randomForest | GPL-2 or GPL-3 |
