@@ -1,3 +1,0 @@
-Comparison,AP difference,95% range,Clear difference
-TabICLv2 (n_estimators=1) minus Random Forest,0.0461,"[0.022, 0.071]",True
-"TabICLv2 (n_estimators=8, default) minus Random Forest",0.0512,"[0.027, 0.075]",True

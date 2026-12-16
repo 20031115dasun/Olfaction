@@ -7,8 +7,9 @@ OFFICIAL CODE - copied WITHOUT CHANGES from:
   (notebook cell 3, everything above "# === main ===").
 
 Only the import block below was added so the cell can be imported as a module.
-The 'md' feature set (smiles_to_descriptors / prepare_md_df) is the 8-descriptor input used
-in our proposal. The model itself is scikit-learn's official RandomForestClassifier.
+The 'md' feature set (smiles_to_descriptors / prepare_md_df) is the 8-descriptor input of the
+historic Random Forest. The 'st' feature set (molblock_to_fingerprint / prepare_st_df) gives the
+1024-bit Morgan fingerprints used by the recent method, the authors' XGBoost model.
 """
 import copy
 import numpy as np

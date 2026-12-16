@@ -1,7 +1,0 @@
-Run,Context rows,Fit + predict (s),Peak process memory (MB),GPU memory (MB)
-Load data only,6517,0.0,108.3,
-Load data + import PyTorch and TabICL,6517,1.9,371.6,0.5
-"TabICLv2 (1 member), bounded context of 1,000",1000,4.5,691.4,361.7
-"TabICLv2 (1 member), full context",6517,3.1,695.6,1921.8
-"TabICLv2 (8 members), full context",6517,16.9,691.5,4051.8
-Random Forest,6517,1.5,347.3,

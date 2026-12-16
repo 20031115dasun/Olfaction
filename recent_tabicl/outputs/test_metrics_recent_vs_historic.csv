@@ -1,4 +1,0 @@
-Model,AP,AUROC,F1,Precision,Recall,Balanced accuracy,Accuracy,Brier,Threshold (from dev),TP,FP,FN,TN,AP 95% CI,Dev OOF AP,Context rows,Fit time (s),Predict time (s),Peak memory so far (MB)
-TabICLv2 (n_estimators=1),0.6823,0.8353,0.6378,0.5908,0.6928,0.7586,0.7892,0.1352,0.3197,309,214,137,1005,"[0.630, 0.731]",0.6483,6517,0.2909,1.5966,1103.2344
-"TabICLv2 (n_estimators=8, default)",0.6875,0.8395,0.6389,0.6102,0.6704,0.7569,0.797,0.1339,0.3504,299,191,147,1028,"[0.635, 0.735]",0.6574,6517,0.2217,13.0122,1103.2344
-Random Forest (proposal),0.6362,0.8083,0.5911,0.5048,0.713,0.7285,0.7357,0.1528,0.3033,318,312,128,907,"[0.580, 0.691]",0.5978,6517,0.73,0.0388,1103.2344

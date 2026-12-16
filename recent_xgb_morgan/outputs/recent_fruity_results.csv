@@ -1,0 +1,2 @@
+feature_group,model,label,accuracy_cv,auroc_cv,auprc_cv,specificity_cv,precision_cv,recall_cv,accuracy_test,auroc_test,auprc_test,specificity_test,precision_test,recall_test
+st,xgb,FRUITY,0.8142,0.8339,0.6662,0.9126,0.6836,0.5351,0.8244,0.8444,0.6872,0.9169,0.6775,0.5388
