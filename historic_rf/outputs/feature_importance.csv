@@ -1,0 +1,9 @@
+Descriptor,Impurity importance,Permutation importance (AP drop),Permutation std
+TPSA,0.1562,0.1764,0.0126
+RingCount,0.0648,0.0952,0.0179
+MolLogP,0.2497,0.0537,0.0086
+NumHDonors,0.0601,0.0513,0.0139
+NumRotatableBonds,0.149,0.046,0.0118
+NumHAcceptors,0.0513,0.0436,0.0091
+MolWt,0.1788,0.0413,0.0091
+HeavyAtomCount,0.0901,0.0211,0.0124

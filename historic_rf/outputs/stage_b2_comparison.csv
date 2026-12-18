@@ -1,0 +1,3 @@
+Model,AP,AUROC,F1,Precision,Recall,Balanced accuracy,Accuracy,Brier,Threshold (from dev),TP,FP,FN,TN
+Breiman & Cutler original (R randomForest),0.634,0.8183,0.6122,0.5066,0.7735,0.749,0.7375,0.1928,0.514,345,336,101,883
+scikit-learn Random Forest (section 9),0.6362,0.8083,0.5911,0.5048,0.713,0.7285,0.7357,0.1528,0.3033,318,312,128,907
