@@ -1,0 +1,23 @@
+{
+ "rows_after_official_cleaning": 8681,
+ "train_rows": 6944,
+ "test_rows": 1737,
+ "label": "FRUITY",
+ "features": "Morgan fingerprint (radius 2, 1024 bits)",
+ "model": "XGBoost (authors' settings)",
+ "cv_auroc": 0.8339,
+ "test_auroc": 0.8444,
+ "test_auprc": 0.6872,
+ "published_all_labels": {
+  "Morgan fingerprints + XGBoost, all labels (paper)": {
+   "AUROC": 0.828,
+   "AUPRC": 0.237
+  }
+ },
+ "versions": {
+  "python": "3.13.9",
+  "xgboost": "3.4.1",
+  "scikit-learn": "1.7.2",
+  "rdkit": "2026.09.3"
+ }
+}
