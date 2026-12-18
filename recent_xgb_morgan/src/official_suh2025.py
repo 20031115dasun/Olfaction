@@ -1,16 +1,3 @@
-"""
-OFFICIAL CODE - copied WITHOUT CHANGES from:
-  Suh, J., Hong, Y. and Park, C. (2025) 'A comparative study of machine learning models on
-  molecular fingerprints for odor decoding', Communications Chemistry, 8, 278.
-  Public OSF archive (project vfru6), file:
-  src/A comparative study of machine learning models on molecular fingerprints for odor decoding_code.ipynb
-  (notebook cell 3, everything above "# === main ===").
-
-Only the import block below was added so the cell can be imported as a module.
-The 'md' feature set (smiles_to_descriptors / prepare_md_df) is the 8-descriptor input of the
-historic Random Forest. The 'st' feature set (molblock_to_fingerprint / prepare_st_df) gives the
-1024-bit Morgan fingerprints used by the recent method, the authors' XGBoost model.
-"""
 import copy
 import numpy as np
 import pandas as pd
@@ -21,7 +8,6 @@ from sklearn.metrics import (accuracy_score, roc_auc_score, average_precision_sc
                              confusion_matrix, precision_score, recall_score)
 RDLogger.DisableLog("rdApp.*")
 
-# ======================= verbatim official code starts here =======================
 # --- functional groups smarts patterns ---
 functional_groups = {
     'hydroxyl': Chem.MolFromSmarts('[OH]'),
