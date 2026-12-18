@@ -1,0 +1,32 @@
+{
+  "source": "dream-olfaction/olfaction-prediction@fb47cb343cdfd5cd8b06b33161dfa8b82c0319c6",
+  "target": "Mean high-concentration FRUIT rating, available subjects",
+  "train": 338,
+  "leaderboard": 69,
+  "test": 69,
+  "python": "3.13.9",
+  "sklearn": "1.7.2",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5",
+  "forest": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 15,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "features": 4869
+}
