@@ -6,3 +6,7 @@ __pycache__/
 __MACOSX/
 .venv/
 .env
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.joblib
